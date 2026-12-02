@@ -7,3 +7,5 @@
 [user]
 	name = João Tagaio
 	email = jtagaio@gmail.com
+[init]
+	defaultBranch = main
