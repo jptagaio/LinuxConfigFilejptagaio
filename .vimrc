@@ -35,6 +35,9 @@ set omnifunc=ale#completion#OmniFunc
 "colorscheme sierra
 colorscheme dracula
 
+"Set no readonly in vimdiff
+set noro
+
 " Syntax enable
 set autoindent
 set smartindent
